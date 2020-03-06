@@ -34,5 +34,5 @@ The mechanics are not always easily separable from the views, but here the view 
 
 ## Dev WIP
 
-Tom and James have been working on [Issue 280](https://gitlab.com/spacebase/spacebase/issues/280) and [MR 223](https://gitlab.com/spacebase/spacebase/merge_requests/223)
+Tom and James have been working on [Issue 280](https://github.com/spacebase/spacebasenz/issues/280) and [MR 223](https://github.com/spacebase/spacebasenz/merge_requests/223)
 

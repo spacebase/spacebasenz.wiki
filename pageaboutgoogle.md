@@ -1,3 +1,3 @@
 This is a test.
 
-[back to home page of wiki](https://gitlab.com/spacebase/spacebase/wikis/home)
+[back to home page of wiki](https://github.com/spacebase/spacebasenz/wikis/home)

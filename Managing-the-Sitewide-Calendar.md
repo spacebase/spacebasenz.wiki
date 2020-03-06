@@ -18,7 +18,7 @@ The sitewide calendar can be found on the grid menu.  It's purpose is to aggrega
 
 The calendar is working and we can add data.  
 
-A second calendar milestone will add a number of convenience features to support integration with other event systems, and ease of use.  [You can see that milestone here](https://gitlab.com/spacebase/spacebase/milestones).
+A second calendar milestone will add a number of convenience features to support integration with other event systems, and ease of use.  [You can see that milestone here](https://github.com/spacebase/spacebasenz/milestones).
 
 ## Adding and Editing Events
 

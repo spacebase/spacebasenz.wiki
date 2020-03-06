@@ -76,7 +76,7 @@ Host an inventory of the companies, people, organizations, and events in the NZ 
 
 We believe we have most of the data and features in place for the directory.
 
-Te only reason this is listed at below 100% is that, in order to get some basics working, we downgraded the [faceted search](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Faceted-Search-Spec) and [map search](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Maps-for-content-navigation) features below MVP functionality for the directory.
+Te only reason this is listed at below 100% is that, in order to get some basics working, we downgraded the [faceted search](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Faceted-Search-Spec) and [map search](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Maps-for-content-navigation) features below MVP functionality for the directory.
 
 ## Feature Set: Content Collaboration
 ### Priority: 2
@@ -85,7 +85,7 @@ Te only reason this is listed at below 100% is that, in order to get some basics
 
 SpaceBase NZ staff currently generate useful homegrown content - videos, blogs, and news, mostly.  This mostly externally hosted or cross-posted to youtube, medium, and facebook. 
 
-We have a high-level description of our strategy to develop content collaboration [here](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Content-Channels).
+We have a high-level description of our strategy to develop content collaboration [here](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Content-Channels).
 
 The summary of this:
 
@@ -93,7 +93,7 @@ The summary of this:
 1. Site-members can create content that must be approved by site-editors.  Like the directory and calendar, we believe that members will contribute to this effort in the long run, but it's just the site-editors today.  
 1. Development of content will generate a record of content creation by site-members, giving them credit for each contribution, and allowing others to find their content via their user profile.  
 
-That last bit, the creation of a public contribution credit record, will be critical in later stages of our platform development.  As soon as the content creation record  exists, it will be pegged to a blockchain.  That feature set is called [Contribution Credits](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Contribution-Credits).  
+That last bit, the creation of a public contribution credit record, will be critical in later stages of our platform development.  As soon as the content creation record  exists, it will be pegged to a blockchain.  That feature set is called [Contribution Credits](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Contribution-Credits).  
 
 We intend to credit users for doing things other than just generating original content - site-members will be considered to have contributed when they do useful things like report bugs, fully complete their profile, bring others to the site who complete their profile, etc. There is a lot we can usefully track and, ultimately, reward.
 
@@ -102,11 +102,11 @@ We intend to credit users for doing things other than just generating original c
 ### Status: 50%
 ### Business Case and Description:
 
-[Impact Projects](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Projects) are projects that have a positive impact on the NZ Space Industry according to our mission and values.     
+[Impact Projects](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Projects) are projects that have a positive impact on the NZ Space Industry according to our mission and values.     
 
 The acid test for the first implementation of this feature set is that editors can describe and organize the NZ AeroSpace Challenge on the site, and report out our progress.  
 
-Projects require [Direct Messaging](https://gitlab.com/spacebase/spacebase/wikis/Direct-Messaging-Spec) The Direct Messaging UI needs a lot of work.  We would like any site-member to be able to DM any other site-member, and any site-member to DM any project or org owner.
+Projects require [Direct Messaging](https://github.com/spacebase/spacebasenz/wikis/Direct-Messaging-Spec) The Direct Messaging UI needs a lot of work.  We would like any site-member to be able to DM any other site-member, and any site-member to DM any project or org owner.
 
 In the long run:
 
@@ -130,7 +130,7 @@ No spec for this, we'll knock this out of the park over time, but on day one it 
 ### Status: 0%
 ### Business Case and Description:
 
-[Impact Reports Spec](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/impact-reporting)
+[Impact Reports Spec](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/impact-reporting)
 
 We will build a mostly static impact report as an MVP, highlighting our activities.
 
@@ -143,7 +143,7 @@ Even Longer term, the federation would want to roll up all the impact reports fr
 ### Status: 0%
 ### Business Case and Description:
 
-This is useful when we have traffic, which might not happen for quite a while.  We did spec it [here](https://gitlab.com/spacebase/spacebase/wikis/opportunity-board), though.
+This is useful when we have traffic, which might not happen for quite a while.  We did spec it [here](https://github.com/spacebase/spacebasenz/wikis/opportunity-board), though.
 
 ## Feature Set: Regions
 ### Priority: N/A
@@ -161,7 +161,7 @@ Teams will run their own SpaceBases as admins, but we will likely host the first
 
 Depends on: having a second regional spacebase.
 
-Not going to cover this because it's so forward looking, but we have a [description here](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/United-Federation-of-SpaceBases).
+Not going to cover this because it's so forward looking, but we have a [description here](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/United-Federation-of-SpaceBases).
 
 ## Feature Set: Industry Collaboration
 ### Priority: N/A

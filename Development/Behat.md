@@ -31,7 +31,7 @@
 
 ### What to test
 
-Testing data privacy and scope is our primary focus - users should only be able to access data and take actions on data that they were intended to.  [We keep our documentation on that up to date here.](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/ACLs-by-user)
+Testing data privacy and scope is our primary focus - users should only be able to access data and take actions on data that they were intended to.  [We keep our documentation on that up to date here.](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/ACLs-by-user)
 
 Secondarily, features or corner cases of features that might not come up in a cursory regression test are good candidates.
 

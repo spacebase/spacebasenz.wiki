@@ -11,4 +11,4 @@ When a user enters a URL on spacebase.co, if the user enters:
 - [ ] biff.mysite.com/bar&foo=baz&123=456, it will be converted to https://biff.mysite.com/bar
 
 
-Back to [Design Specs](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs)
+Back to [Design Specs](https://github.com/spacebase/spacebasenz/wikis/Design-Specs)

@@ -46,7 +46,7 @@ Needs to be broken up but there is some useful stuff here.
 
 Tom is working on a forking off the Local Setup section here: 
 
-https://gitlab.com/spacebase/spacebase/wikis/Local-environment-setup
+https://github.com/spacebase/spacebasenz/wikis/Local-environment-setup
 
 Here's [a great blog post](https://thinktandem.io/blog/2017/10/23/killer-d8-workflow-using-lando-and-platform-sh/) that will give you some background on the tools we use.
 
@@ -62,11 +62,11 @@ Here's [a great blog post](https://thinktandem.io/blog/2017/10/23/killer-d8-work
 
 ## Communication
 
-1. Keep your contact info and availability up to date on the [People Page](https://gitlab.com/spacebase/spacebase/wikis/People).
+1. Keep your contact info and availability up to date on the [People Page](https://github.com/spacebase/spacebasenz/wikis/People).
 1. [Set your status on slack](https://get.slack.help/hc/en-us/articles/201864558-Set-your-Slack-status-and-availability) when you come or go.
 1. Respond yes or no to meeting requests as soon as you can.
 1. If you can't make standups, post your blockers and what you are working on in the slack channel ["#dev_standups"](https://democratizespace.slack.com/messages/GB1AGHV7Z/)
-1. Read the this Page, [the Roadmap](https://gitlab.com/spacebase/spacebase/wikis/Roadmap), your issues and milestones.  The Product Manager may send you an occasional email as well.
+1. Read the this Page, [the Roadmap](https://github.com/spacebase/spacebasenz/wikis/Roadmap), your issues and milestones.  The Product Manager may send you an occasional email as well.
 
 
 ## Dev and QA Process
@@ -75,16 +75,16 @@ Here's [a great blog post](https://thinktandem.io/blog/2017/10/23/killer-d8-work
 2. **Writing Code**: When working on a bug/feature, develop on a feature branch and sync to the ***_dev_*** branch.  We sync to master (prod) only from dev, after a review of our work by others.
 3. **Writing Tests and Docs**: When Tests and docs are needed for an issue you are working on, you have three choices, you can (A) add them as part of the fix and close when done, (B) Add the Needs-Docs and/or BeHat labels, or (C) open a new issue to create the needed tests/docs.  As always, add/reassign people as needed to get things done.
 4. **Requesting QA**: Label work that you need QA'd with one of the QA labels (QA-dev, QA-prod, QA-feature-branch) and it will get QA'd on that branch.  If a feature involves config, mention that and anything else you think is important to the person QA-ing your stuff. 
-5. **Performing QA**: When you QA an existing issue: Always explain your QA result in a comment on the issue.  If you find an issue is resolved, mark it as QA-Approved-blah.  If it's not resolved, or if it's a new bug that you just created an issue for, then the bug needs to be prioritized.  If it's obviously critical to the features we are trying to push to dev, make sure it's in the milestone that we are pushing to dev.  If you have any doubt in your mind about prioritization, add the project manager to the issue.  See [the section on QA below](https://gitlab.com/spacebase/spacebase/wikis/Development#qa-your-work) for more on QA process and methods.   
+5. **Performing QA**: When you QA an existing issue: Always explain your QA result in a comment on the issue.  If you find an issue is resolved, mark it as QA-Approved-blah.  If it's not resolved, or if it's a new bug that you just created an issue for, then the bug needs to be prioritized.  If it's obviously critical to the features we are trying to push to dev, make sure it's in the milestone that we are pushing to dev.  If you have any doubt in your mind about prioritization, add the project manager to the issue.  See [the section on QA below](https://github.com/spacebase/spacebasenz/wikis/Development#qa-your-work) for more on QA process and methods.   
 6. **Notifying folks**: DM people on slack is the preferred quick notification method.  Notify people any time you are relieving yourself of responsibility (reassigning a ticket, blocked on a ticket, etc.).***
 7. **Merge Requests for QA**: When you want someone to QA your stuff, creating a merge request is helpful because platform.sh will create an env for each merge request, and QA will go more quickly and be more accessible to more people.  You must have QA labels on the issues involved or the merge request to get QAs attention.  Notifying the people you want to QA by slack DM is helpful.
 8. **Merge Requests for Collaboration on the Merge**: If you can't merge, or need to collaborate on a merge, then notify the folks you need to collaborate with via slack DM and assign them to the merge request.
 9. **Merge requests for your own environment**: It's fine to create a merge request for your own use in order to spin up a platform.sh environment - just assign yourself and no one will try to help out with that.
 10. **Pushing to dev**: The Project Manager will coordinate a set of features and bug-fixes that we are targeting for the next push to prod each week.  Rich will probably try to QA everything on dev sometime in the middle or second half of the week, and push to prod on Mondays, but that just depends on the circumstances.  We are trying to minimize the amount of merging and QA required on dev by making small milestones and pushing each week - that's not easy to do - everyone should think about this and chip in with advice to help that happen.
 11. **Pushing to prod**: If everything on dev is approved, push to prod.  No approval is required to make that push.  We have a howto on prod pushes below.  Everyone should know how to push to prod.  This is something that each new person should do during their first week on the job.  
-12. **Filing Issues**: Review and USE our [labels for issues](https://gitlab.com/spacebase/spacebase/labels)!  The labels alone will tell you a ton about how we develop - using them is critical to getting the correct next step in place.  When filing bugs, file the bug report you would like to be assigned - URL/Expected Behavior/Observed Behavior at a minimum.
+12. **Filing Issues**: Review and USE our [labels for issues](https://github.com/spacebase/spacebasenz/labels)!  The labels alone will tell you a ton about how we develop - using them is critical to getting the correct next step in place.  When filing bugs, file the bug report you would like to be assigned - URL/Expected Behavior/Observed Behavior at a minimum.
 
-*** If slack DM doesn't work, you should pick up the phone or email to notify people same-day ( or use a google hangout or whatever ).  Our contact info is on [the People page in this wiki](https://gitlab.com/spacebase/spacebase/wikis/People).  We expect that the messages on #dev will not always be seen.  #dev is a great place to chat, and should be used for that purpose rather than using anything else to chat, but it's noisy and people will miss some messages there.  Gitlab Todos are really @mentions and although people will use them, we don't currently require that, so please notify people via DM on slack or reach them via another method.  Don't assume people will see all of the #dev messages.
+*** If slack DM doesn't work, you should pick up the phone or email to notify people same-day ( or use a google hangout or whatever ).  Our contact info is on [the People page in this wiki](https://github.com/spacebase/spacebasenz/wikis/People).  We expect that the messages on #dev will not always be seen.  #dev is a great place to chat, and should be used for that purpose rather than using anything else to chat, but it's noisy and people will miss some messages there.  Gitlab Todos are really @mentions and although people will use them, we don't currently require that, so please notify people via DM on slack or reach them via another method.  Don't assume people will see all of the #dev messages.
 
 ## Prerequisites
 
@@ -102,8 +102,8 @@ These are the steps to get your site installed locally for the first time.
 1. **Download Code** with `git clone git@gitlab.com:spacebase/spacebase.git && cd spacebase`
 2. **Log into platform via lando** with `lando platform auth:password-login` and logging in with your platform.sh password should work.
 3. **Set the platform project** with `platform project:set-remote ensz4qdpjmziw`. This tells the platform cli tool which project to associate with.
-4. **Start your local services** with`lando start`. This looks to your [.lando.yml](https://gitlab.com/spacebase/spacebase/blob/dev/.lando.yml) file to build and start the docker containers that make up the project.
-5. **Build project dependencies** with `lando platform build`. With all the containers created, this command from platform will use the build flavor in the [.platform.app.yml](https://gitlab.com/spacebase/spacebase/blob/dev/.platform.app.yaml#L37) file to install and update the dependencies. In our case its set to composer so this will run a composer install.
+4. **Start your local services** with`lando start`. This looks to your [.lando.yml](https://github.com/spacebase/spacebasenz/blob/dev/.lando.yml) file to build and start the docker containers that make up the project.
+5. **Build project dependencies** with `lando platform build`. With all the containers created, this command from platform will use the build flavor in the [.platform.app.yml](https://github.com/spacebase/spacebasenz/blob/dev/.platform.app.yaml#L37) file to install and update the dependencies. In our case its set to composer so this will run a composer install.
 
 At this point you should get a status message showing you all your services have been built with the URLs they exist at. If you want more information on your local envoirment you can run the [`lando info`](https://docs.devwithlando.io/cli/info.html) command which gives details on each service.
 
@@ -165,9 +165,9 @@ With your local setup you are now ready to make your changes. To log into your s
 IF you want to [put your site into [dev mode](https://www.drupaleasy.com/quicktips/enabling-development-mode-local-drupal-8-site) you can do it with the command `lando drupal site:mode dev`. Just make sure you don't commit the config changes this makes.
 
 #### Contrib & Custom Code
-To download contrib modules or themes we use composer. From the project root run `lando composer require drupal/module-name`. This will automatically put the libraries in the right place which is defined in the [composer.json installer path section](https://gitlab.com/spacebase/spacebase/blob/dev/composer.json#L92). This means that modules will go in `web/modules/contrib/` and themes will go in `web/themes/contrib`. All of these "vendor" directories are being ignored by git and should never be commited.
+To download contrib modules or themes we use composer. From the project root run `lando composer require drupal/module-name`. This will automatically put the libraries in the right place which is defined in the [composer.json installer path section](https://github.com/spacebase/spacebasenz/blob/dev/composer.json#L92). This means that modules will go in `web/modules/contrib/` and themes will go in `web/themes/contrib`. All of these "vendor" directories are being ignored by git and should never be commited.
 
-All of our module custom code lives in [`web/modules/custom`](https://gitlab.com/spacebase/spacebase/tree/dev/web/modules/custom). Ideally when you are working on custom code you want to keep all related functionality together. For example if I was to start working on an event registration feature that required some custom code, I would created a `spacebase_events` module. If I need to make some small redirect for the site as a whole, then I might just add that to the `spacebase_core` module.
+All of our module custom code lives in [`web/modules/custom`](https://github.com/spacebase/spacebasenz/tree/dev/web/modules/custom). Ideally when you are working on custom code you want to keep all related functionality together. For example if I was to start working on an event registration feature that required some custom code, I would created a `spacebase_events` module. If I need to make some small redirect for the site as a whole, then I might just add that to the `spacebase_core` module.
 
 There are many resources out there for the best practices of Drupal 8 module development including [Drupal Documentation](https://www.drupal.org/docs/8/creating-custom-modules). If you are unsure how to accomplish something, ask another developer in slack.
 
@@ -220,7 +220,7 @@ If you are working on a branch with someone else, you will follow the same steps
 
 **OUT OF DATE**
 
-Note: This stuff changes with the current project manager, so look at [our issue labels](https://gitlab.com/spacebase/spacebase/labels) to get a better idea of the current philosophy.
+Note: This stuff changes with the current project manager, so look at [our issue labels](https://github.com/spacebase/spacebasenz/labels) to get a better idea of the current philosophy.
 
 Talk to the project manager if you need help prioritizing bugs. 
 
@@ -229,7 +229,7 @@ We have the following Priority Labels:
 * ***P1*** - this is an emergency bug fix to prod and needs to get pushed ASAP
 * ***M1*** - this is a required part of a feature milestone - the feature cannot be pushed to prod without it.
 
-See the QA section of the [Dev Process](https://gitlab.com/spacebase/spacebase/wikis/Development#dev-process) section to understand the QA process on this team.
+See the QA section of the [Dev Process](https://github.com/spacebase/spacebasenz/wikis/Development#dev-process) section to understand the QA process on this team.
 
 We have a regression test site page for the site that covers basic manual regression testing:
 
@@ -391,7 +391,7 @@ Some times things might go wrong. Don't spend too long banging your head against
 * `lando drush cr` will rebuild your drupal cache.
 * `lando restart` will restart the entire set of services.
 
-See also tips and tricks on the [developer addendum](https://gitlab.com/spacebase/spacebase/wikis/Development/Development-Addendum) page.
+See also tips and tricks on the [developer addendum](https://github.com/spacebase/spacebasenz/wikis/Development/Development-Addendum) page.
 
 ## Glossary
 

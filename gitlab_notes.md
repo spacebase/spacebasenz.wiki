@@ -19,7 +19,7 @@ Gitlab tutorial: https://www.youtube.com/watch?v=X0yG1nEh8-8
 
 This is a somewhat funky and confusing part of our gitlab setup, so it can use a few words.  
 
-Our main project is called "spacebase".  That's here: https://gitlab.com/spacebase/spacebase
+Our main project is called "spacebase".  That's here: https://github.com/spacebase/spacebasenz
 
 If you visit the "members" settings you will not be able to make someone an owner, but you can add a member.
 

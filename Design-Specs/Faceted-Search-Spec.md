@@ -38,7 +38,7 @@ A search edit box is available in the top bar of the home page on all pages exce
 
 The one page that does not contain a search edit box in the top bar is /search.  The search text string is typed into an edit box below the top bar on that page.  Most of this spec covers the behaviour of /search.
 
-The map is a separate search tool that is covered [here](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Maps-for-content-navigation)
+The map is a separate search tool that is covered [here](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Maps-for-content-navigation)
 
 ### Basic features of the search page:
 

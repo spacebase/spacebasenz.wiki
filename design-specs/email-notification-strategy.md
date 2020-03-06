@@ -87,11 +87,11 @@ We only have a few members sending email and a few staff, so everything should g
 
 ## See also:
 
-[Examining Email Logs](https://gitlab.com/spacebase/spacebase/wikis/Examine-Email-Logs)
+[Examining Email Logs](https://github.com/spacebase/spacebasenz/wikis/Examine-Email-Logs)
 
 [[SiteOps]]
 
-[Editing System Emails](https://gitlab.com/spacebase/spacebase/wikis/Editing-System-Emails)
+[Editing System Emails](https://github.com/spacebase/spacebasenz/wikis/Editing-System-Emails)
 
 [Notes from Stephen and Kurt on behat testing email](https://docs.google.com/document/d/1jt-GCTH6bgZN311qyUjHK-soJfcfNLMBoh6rqx8YEpA/edit#heading=h.22co9wdi70cy)
 

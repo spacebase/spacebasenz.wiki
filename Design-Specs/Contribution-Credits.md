@@ -20,9 +20,9 @@ V1 - Reviewed by Rich, Tom, Em, Eric. Stephen
 
 ## Related Issues
 
-[303 - Contribution Credits Export View](https://gitlab.com/spacebase/spacebase/issues/303)
+[303 - Contribution Credits Export View](https://github.com/spacebase/spacebasenz/issues/303)
 
-[298- Contribution Credits on User Profiles](https://gitlab.com/spacebase/spacebase/issues/298)
+[298- Contribution Credits on User Profiles](https://github.com/spacebase/spacebasenz/issues/298)
 
 ## Summary
 

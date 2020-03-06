@@ -89,7 +89,7 @@ News is the extremely brief stuff that you see on our facebook feed.  The conten
 
 I haven't even looked to see if there is metadata that facebook requires to create a feed post.  We will obviously have to include all the facebook required fields in our requirements for creating a news post.  
 
-Feature spec in progress here: [News](https://gitlab.com/spacebase/spacebase/wikis/News)
+Feature spec in progress here: [News](https://github.com/spacebase/spacebasenz/wikis/News)
 
 ### Blogs
 
@@ -107,7 +107,7 @@ We have a youtube channel today, and it has playlists and a few other bits of me
 
 It would be useful to have our own tag system for this feature at some point, allowing users to use or create tags.  Mimicing playlists or other tags on our Youtube channel may not work for contributors, who we hope to be our biggest content sources.  The reasoning here is that we are in a highly specialized industry vertical that youtube probably doesn't have tags for.
 
-[Feature spec in progress here](https://gitlab.com/spacebase/spacebase/wikis/Video)
+[Feature spec in progress here](https://github.com/spacebase/spacebasenz/wikis/Video)
 
 ### Events
 

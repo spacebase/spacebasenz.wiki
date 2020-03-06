@@ -49,7 +49,7 @@ If you want to learn more about drupal, I suggest this a generic drupal admin tu
 
 This stuff may require use of the command line and/or  writing code
 
-[Bulk data operations on spacebase](https://gitlab.com/spacebase/spacebase/wikis/Data-Imports,-starting-with-Organizations)
+[Bulk data operations on spacebase](https://github.com/spacebase/spacebasenz/wikis/Data-Imports,-starting-with-Organizations)
 
 ## Important Drupal Config Notes
 

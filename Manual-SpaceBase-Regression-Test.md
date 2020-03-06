@@ -18,7 +18,7 @@
 
 This is a basic regression test template to help you test the basic functions and data access logic of spacebase.co.  
 
-See [this document](https://gitlab.com/spacebase/spacebase/wikis/ACLs%20by%20user%20type) to understand how data should be accessed on the site.
+See [this document](https://github.com/spacebase/spacebasenz/wikis/ACLs%20by%20user%20type) to understand how data should be accessed on the site.
 
 ### Basics
 

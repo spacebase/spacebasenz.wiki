@@ -25,49 +25,49 @@ This page has design specs, but also some standards and forward looking designs,
 ## Standards
 
 Conventions for access to data and features:
-[ACLs by user type](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/ACLs-by-user)
+[ACLs by user type](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/ACLs-by-user)
 
 ### Unimplemented Proposed Conventions:
 
-[Site Standard URL Parsing](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Site-Standard-URL-Parsing) - attempt to overcome painfully restrictive drupal url entry defaults.
+[Site Standard URL Parsing](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Site-Standard-URL-Parsing) - attempt to overcome painfully restrictive drupal url entry defaults.
 
-[UI/UX Standards](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/UX-standards)
+[UI/UX Standards](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/UX-standards)
 
 ## Active Feature Specs
 
-[Impact Reporting](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/impact-reporting)
+[Impact Reporting](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/impact-reporting)
 
-[Direct Messaging](https://gitlab.com/spacebase/spacebase/wikis/Direct-Messaging-Spec)
+[Direct Messaging](https://github.com/spacebase/spacebasenz/wikis/Direct-Messaging-Spec)
 
-[Email Notification](https://gitlab.com/spacebase/spacebase/wikis/design-specs/email-notification-strategy)
+[Email Notification](https://github.com/spacebase/spacebasenz/wikis/design-specs/email-notification-strategy)
 
-[Faceted Search](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Faceted-Search-Spec)
+[Faceted Search](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Faceted-Search-Spec)
 
-[Content Channels](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Content-Channels)
+[Content Channels](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Content-Channels)
 
-[Maps for content navigation](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Maps-for-content-navigation)
+[Maps for content navigation](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Maps-for-content-navigation)
 
-[Video](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Video)
+[Video](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Video)
 
-[News](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/News)
+[News](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/News)
 
-[Projects](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Projects)
+[Projects](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Projects)
 
-[Contribution Credits](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Contribution-Credits)
+[Contribution Credits](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Contribution-Credits)
 
 #### WIP feature specs:
 
-[User Signup](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/User-Signup)
+[User Signup](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/User-Signup)
 
-[Time Series Analytics for Content Data](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/time-series-analytics-for-content)
+[Time Series Analytics for Content Data](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/time-series-analytics-for-content)
 
-[User Skills](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/user-skills)
+[User Skills](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/user-skills)
 
-[Opportunity Board](https://gitlab.com/spacebase/spacebase/wikis/opportunity-board)
+[Opportunity Board](https://github.com/spacebase/spacebasenz/wikis/opportunity-board)
 
 #### Archived feature specs:
 
-[Organization Member Management](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Organization-Member-Management)
+[Organization Member Management](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Organization-Member-Management)
 
 Organization Transfer - busted gitlab wiki code caused this page to be lost.
 
@@ -75,19 +75,19 @@ Organization Transfer - busted gitlab wiki code caused this page to be lost.
 
 This roadmap lists all our milestones/epics in priority order by group:
 
-[Roadmap](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/Roadmap)
+[Roadmap](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/Roadmap)
 
 We will perform each UI/UX redesign in an organized, analytic, purposeful, defensible way:
 
-[UI/UX Redesigns](https://gitlab.com/spacebase/spacebase/wikis/UI/UX-Redesigns)
+[UI/UX Redesigns](https://github.com/spacebase/spacebasenz/wikis/UI/UX-Redesigns)
 
 How we will host multiple instances - forward looking strategic stuff.:
 
-[UFS](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/United-Federation-of-SpaceBases)
+[UFS](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/United-Federation-of-SpaceBases)
 
 Architecture of the forward looking stuff.  Whoa, nelly!  This is pretty far in the future.  Not much here.:
 
-[UFS mechanics](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/The-Mechanics-of-Federating-SpaceBase-Data)
+[UFS mechanics](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/The-Mechanics-of-Federating-SpaceBase-Data)
 
 ## Other
 

@@ -49,7 +49,7 @@ FYI, we also have a few other related domains that google apps receives mail for
 
 Ask Rich if you need creds to configure mailgun.  He'll add you to lastpass.
 
-We have a page describing our [System Emails](https://gitlab.com/spacebase/spacebase/wikis/design-specs/email-notification-strategy) and on [MailGun](https://gitlab.com/spacebase/spacebase/wikis/mailgun)
+We have a page describing our [System Emails](https://github.com/spacebase/spacebasenz/wikis/design-specs/email-notification-strategy) and on [MailGun](https://github.com/spacebase/spacebasenz/wikis/mailgun)
 
 We have a [google group for email testers](https://groups.google.com/a/spacebase.co/forum/#!managemembers/mailtesters/members/active) and a [google group for site-admins that audit/publish production content](https://groups.google.com/a/spacebase.co/forum/#!forum/all-editor-mail).
 
@@ -222,7 +222,7 @@ There are still a bunch of things you need the platform.sh CLI to do, though.  T
 
 ## See Also
 
-[SiteOps](https://gitlab.com/spacebase/spacebase/wikis/SiteOps)
+[SiteOps](https://github.com/spacebase/spacebasenz/wikis/SiteOps)
 [[All SpaceBase LLC's External Content Sites]]
 
 

@@ -53,6 +53,6 @@ https://www.drupal.org/docs/8/modules/metatag
 
 Original ticket for the metatags feature with some implementation notes: 
 
-https://gitlab.com/spacebase/spacebase/issues/226
+https://github.com/spacebase/spacebasenz/issues/226
 
 

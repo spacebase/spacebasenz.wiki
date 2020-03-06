@@ -31,7 +31,7 @@ Over time, the platforms (SpaceBases) could become more and more federated allow
 * Share a decentralized international calendar (and ultimately an interplanetary one).
 * Share an international publication (a collection of blogs, like a medium publication - kind of a best of all spacebases thing).
 
-See also: [The Mechanics of Federating SpaceBase Data](https://gitlab.com/spacebase/spacebase/wikis/Design-Specs/The-Mechanics-of-Federating-SpaceBase-Data)
+See also: [The Mechanics of Federating SpaceBase Data](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/The-Mechanics-of-Federating-SpaceBase-Data)
 
 But, on day one, we are simply allowing others to use a website just like ours.  We are making a copy that is not linked to their site.  We are collaborating with them, providing a service, and allowing them to build with us.  In some cases, we may even host them.
 

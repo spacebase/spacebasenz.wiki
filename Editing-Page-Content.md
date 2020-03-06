@@ -51,4 +51,4 @@ If you can't find the content you want to change in the admin menus, just go to 
 
 
 
-Back to the [Site Administrators Guide contents](https://gitlab.com/spacebase/spacebase/wikis/Site%20Administrators%20Guide)
+Back to the [Site Administrators Guide contents](https://github.com/spacebase/spacebasenz/wikis/Site%20Administrators%20Guide)

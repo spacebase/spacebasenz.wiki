@@ -43,7 +43,7 @@ Here are some screenshots of adding a post as an admin:
 
 ## Reviewing a contributed post
 
-When a contributor creates a post, we will get an email notification.  For now, it goes to the whole team.  See [the page on email notifications for this stuff](https://gitlab.com/spacebase/spacebase/wikis/design-specs/email-notification-strategy#content-editor-mail)
+When a contributor creates a post, we will get an email notification.  For now, it goes to the whole team.  See [the page on email notifications for this stuff](https://github.com/spacebase/spacebasenz/wikis/design-specs/email-notification-strategy#content-editor-mail)
 
 ### Why we edit
 

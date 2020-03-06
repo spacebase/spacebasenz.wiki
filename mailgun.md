@@ -53,10 +53,10 @@ You can see if Authorized recipients is turned on for the sandbox in the domain 
 
 ### Viewing Mail Logs
 
-[Examine from the CLI](https://gitlab.com/spacebase/spacebase/wikis/Examine-Email-Logs)
+[Examine from the CLI](https://github.com/spacebase/spacebasenz/wikis/Examine-Email-Logs)
 
 [View on Mailgun](https://app.mailgun.com/app/logs/beta.spacebase.co)  - You can choose the domain on the left hand side.
 
 ## See also
 
-[All system emails and triggers](https://gitlab.com/spacebase/spacebase/wikis/design-specs/email-notification-strategy)
+[All system emails and triggers](https://github.com/spacebase/spacebasenz/wikis/design-specs/email-notification-strategy)

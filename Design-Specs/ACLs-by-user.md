@@ -39,7 +39,7 @@ The permissions set for access to major features presenting data.
 | Org discussions |view| X | X | X |  X |X | Org Members can currently read and edit but not delete their own if sub-comments remain |
 |  |create post, edit own, delete own|   |   | X | X | X | |
 |  |edit any, delete any|   |   |   | X | X | |
-|  |topic pinning|   |   |   |  X |X | [#132](https://gitlab.com/spacebase/spacebase/issues/132)  |
+|  |topic pinning|   |   |   |  X |X | [#132](https://github.com/spacebase/spacebasenz/issues/132)  |
 
 #### Organization summary
 Any site-member can create an organization, which will make them the Owner of that Org. They can then invite members, but not direct-add them. Org-Owners can edit members' membership and title in the organization.
@@ -66,7 +66,7 @@ Any site-member can create an organization, which will make them the Owner of th
 |  |edit any, delete any|   |   |   | X | X | |
 |  | make group private|   |   |   |  X |X | On a resource by resource basis, resources can be made group-private|
 |  | make public once private|   |   |   |   | | You can never revert private data to public|
-|  |topic pinning|   |   |   |  X |X | [#132](https://gitlab.com/spacebase/spacebase/issues/132)  |
+|  |topic pinning|   |   |   |  X |X | [#132](https://github.com/spacebase/spacebasenz/issues/132)  |
 
 
 #### Projects summary
@@ -79,7 +79,7 @@ Projects have private discussion threads and resources.  Only the project owner 
 | --- | --- | --- | --- | --- | 
 | Calendar, Site-level |view| X | X |  |
 |  |create post, publish post, edit own, edit any, delete own, delete any|   | |Admin only |
-|  |export to google calendar|  X | X | [#143](https://gitlab.com/spacebase/spacebase/issues/143)  |
+|  |export to google calendar|  X | X | [#143](https://github.com/spacebase/spacebasenz/issues/143)  |
 |  |suggest an event| | X | |
 
 #### Blog Data

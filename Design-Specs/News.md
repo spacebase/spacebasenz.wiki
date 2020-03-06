@@ -36,7 +36,7 @@ It may be non-trivial to duplicate the slick embed nature of facebook.  They see
 
 ## See also
 
-[Content channels](https://gitlab.com/spacebase/spacebase/wikis/Content-Channels)
+[Content channels](https://github.com/spacebase/spacebasenz/wikis/Content-Channels)
 
 
 
