@@ -57,7 +57,7 @@ Conventions for access to data and features:
 
 #### WIP feature specs:
 
-[User Signup](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/User-Signup)
+[User Signup](https://github.com/spacebase/spacebasenz/wiki/User-Signup)
 
 [Time Series Analytics for Content Data](https://github.com/spacebase/spacebasenz/wikis/Design-Specs/time-series-analytics-for-content)
 
