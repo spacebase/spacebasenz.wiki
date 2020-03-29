@@ -18,13 +18,13 @@
 
 ## **Usernames**
 
-It would be nice to get rid of usernames, and will probably be necessary at some point, but   that might be a difficult problem.
-
-Usernames are a necessary evil with the current design.  It's just the way a lot of drupal is designed, apparently.  Email addresses are required and superior to usernames **as** usernames in many ways, so, in this authors opinion, we clearly have an inefficient design in more than one sense. 
+Usernames are required with the current design.  
 
 **Allowable usernames today:**
 
 We allow and expect users to use their email addresses as their usernames.
+
+Note that issue #428 (https://github.com/spacebase/spacebasenz/issues/428) attempts to dissalow the @symbol.
 
 On user signup, we Disallow special characters (on a standard keyboard), save for the space, period (.), hyphen (-), apostrophe ('), underscore (_), the @ sign, and plus sign (+).
 
