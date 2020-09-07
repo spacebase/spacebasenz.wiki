@@ -23,9 +23,9 @@ Slack instance home is: https://democratizespace.slack.com
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-SpaceBase.co Wiki - spacebase.co is a site for federated content and impact collaboration.  
+#### Status: Useful but out of date - These were ported over from a different VCS and Hosting environment (Platform and Gitlab instead of github and pantheon) and anything related to those tools and to devops stuff needs to be scrapped and rewritten for the most part.
 
-[New to Gitlab? - our gitlab notes are here:](gitlab_notes).
+SpaceBase.co Wiki - spacebase.co is a site for federated content and impact collaboration.  
 
 ## Dev and Production websites
 - **Production:** https://spacebase.co
