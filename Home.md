@@ -2,13 +2,18 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Dev and Production websites](#dev-and-production-websites)## Current Slack Invite Link
+- [Dev and Production websites](#dev-and-production-websites)
+
+## Current Slack Invite Link and Zoom Channel
 
 [Current SpaceBase slack channel invite link](https://join.slack.com/t/democratizespace/shared_invite/enQtNDY5NDEyMzc4MTUxLTliNzg4OWZjNWU2ZjcwYjk0ZjMwNTRlZjczZmFmNTFlODYzYTBiY2JlM2I4MjU2N2RhMDQwZjI5OWI5NTk2NzU)
 
 Slack instance home is: https://democratizespace.slack.com
 
+Use #webdev for internal webdev chat
+
 **SpaceBase Main Zoom Meeting ID:** 4442222017
+
 - [Current Slack Invite Link](#current-slack-invite-link)
 - [Developer Stuff](#developer-stuff)
     - [Developer Home](#developer-home)
